@@ -54,10 +54,6 @@ Heart Issues contains both `yes` and `No`; standardize capitalization to `Yes` a
 2. Correct or resolve the data quality items above.
 3. Rebuild the CancerHistory cross-tab with Smoking Status and Cancer History, using a record count.
 4. For each chart or PivotTable, verify the aggregation matches the question: average charges for charge comparisons; sum of surgeries and average HbA1C for transplant comparisons; averages or correlation for age relationships.
-5. If source data changes, update the source tables and Healthcare table, then select **Data → Refresh All**. Confirm PivotTable ranges, charts, and slicer report connections include the updated records.
 
-Group averages are descriptive. They can be affected by sample size and other patient differences and do not establish causation.
-
-## Source and reference date
 
 Source: user-provided `healthcare (1).xlsx` workbook and the accompanying project brief. Age calculations use 8 June 2023 as the reference date.
